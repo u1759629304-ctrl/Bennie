@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fredoka:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-sunflower-50: #fff9e6;
+  --color-sunflower-100: #fff0c2;
+  --color-sunflower-400: #ffc833;
+  --color-sunflower-500: #ffb300;
+  --color-sunflower-600: #e69900;
+}
+
+body {
+  background-color: #fafafa;
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
